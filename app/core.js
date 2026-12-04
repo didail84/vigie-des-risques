@@ -454,7 +454,7 @@ function calculErosion({ r, k, pente, longueur, c, p, surface }) {
 }
 
 /* ---------- mises à jour ---------- */
-function compareVersion(a, b) { const x = a.replace(/^v/, '').split('.').map(Number), y = b.replace(/^v/, '').split('.').map(Number); for (let i = 0; i < 3; i++) { if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); } return 0; }
+function compareVersion(a, b) { const x = a.replace(/^v/i, '').split('.').map(Number), y = b.replace(/^v/i, '').split('.').map(Number); for (let i = 0; i < 3; i++) { if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); } return 0; }
 async function verifierMaj(silencieux) {
   try {
     const j = await P.json(`https://api.github.com/repos/${DEPOT}/releases/latest`, { headers: { accept: 'application/vnd.github+json' } });
