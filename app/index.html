@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://data.geopf.fr https://www.georisques.gouv.fr https://tilecache.rainviewer.com; connect-src 'self'">
+<title>La Vigie des Risques</title>
+<link rel="stylesheet" href="polices.css">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="cote">
+    <div class="logo"><span id="logo"></span><div><b>La Vigie</b><small>des Risques · Chantier</small></div></div>
+    <nav id="nav" aria-label="Navigation principale"></nav>
+    <nav id="nav-bas" aria-label="Réglages"></nav>
+  </aside>
+  <div id="colonne">
+    <header id="barre">
+      <label class="recherche-globale"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="recherche-globale" aria-label="Rechercher un lieu" placeholder="Lieu, chantier, adresse… puis Entrée"></label>
+      <span class="espace"></span>
+      <button class="btn crise" data-a="crise"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg>Mode crise</button>
+      <button class="btn prim" id="btn-actu" data-a="toutActualiser">Actualiser</button>
+      <button class="btn" data-a="modeSimple" title="Mode enfants à grosses images"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M7 21v-5a5 5 0 0 1 10 0v5"/></svg>Mode enfants</button>
+      <a href="#famille" id="profil" class="avatar" aria-label="Profils"></a>
+    </header>
+    <div id="vue"></div>
+    <footer id="etat"></footer>
+  </div>
+</div>
+<div id="crise" hidden></div>
+<div id="toasts"></div>
+<div id="modal" hidden></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="france.js"></script>
+<script src="data.js"></script>
+<script src="quiz.js"></script>
+<script src="livres.js"></script>
+<script src="core.js"></script>
+<script src="vues.js"></script>
+<script src="actions.js"></script>
+<script src="quizmoteur.js"></script>
+<script src="bibliotheque.js"></script>
+<script src="veille.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+LA VIGIE DES RISQUES — version 2.0.0
+Risques naturels pour la maison et les chantiers : pluies, crues, érosion,
+feux de forêt, séismes, volcans, argiles. Avec un mode enfants.
+
+INSTALLER
+---------
+Mac (macOS 12 ou plus récent)
+  1. Décompressez le fichier zip.
+  2. Clic droit sur « Installer_Mac.command » > Ouvrir > Ouvrir
+     (la première fois, le Mac demande confirmation car le fichier vient d'Internet).
+  3. Suivez la fenêtre : Node.js est installé si besoin (mot de passe du Mac demandé),
+     puis l'application est construite et copiée dans Applications (5 à 10 minutes).
+
+Windows 10 / 11
+  1. Décompressez le fichier zip (clic droit > Extraire tout).
+  2. Double-cliquez sur « Installer_Windows.bat ».
+     Si Windows affiche « Windows a protégé votre ordinateur » : Informations
+     complémentaires > Exécuter quand même.
+  3. Un raccourci « La Vigie des Risques » est créé sur le Bureau.
+  Sur le PC du travail, si l'installation est bloquée : utilisez la page Claude.
+
+PREMIERS RÉGLAGES
+-----------------
+  1. Poste de veille (page d'accueil) : tapez l'adresse de la maison > choisissez-la.
+  2. Mes chantiers : ajoutez vos chantiers par adresse ou coordonnées GPS.
+  3. Réglages : collez la clé Gemini (gratuite, aistudio.google.com/apikey)
+     pour l'assistant IA. La clé Météo-France (vigilance) est facultative.
+  4. Cliquez « Tout actualiser ». L'application actualise aussi toute seule
+     au démarrage si les données ont plus d'une heure.
+
+NOUVEAU EN 2.0 : LA VEILLE AUTOMATIQUE
+--------------------------------------
+  - Fermer la fenêtre ne quitte plus : la Vigie reste près de l'horloge
+    (barre des menus sur Mac, zone de notification sur Windows) et surveille.
+    L'icône devient rouge quand il y a une alerte. Pour quitter vraiment :
+    clic sur l'icône > Quitter, ou Cmd+Q / Ctrl+Q.
+  - Réglages > Veille : fréquence d'actualisation, lancement au démarrage
+    de l'ordinateur, heures silencieuses (22 h - 5 h par défaut ; les alertes
+    rouges passent quand même).
+  - Réglages > Alertes : types d'alertes et seuils (montée d'une rivière,
+    magnitude des séismes).
+  - Bulletin du matin : un PDF chaque jour à l'heure choisie (5 h 30 par défaut),
+    rangé dans Documents/La Vigie des Risques/Bulletins.
+    Envoi par mail (facultatif) : il faut un « mot de passe d'application » Gmail
+    (myaccount.google.com/apppasswords, la validation en 2 étapes doit être
+    activée), à coller dans Réglages > Bulletin. Pas votre mot de passe Gmail normal.
+  - Bouton rouge « Mode crise » en haut : consignes, numéros, plan familial et kit
+    en une seule page. Touche Échap pour fermer.
+
+OÙ SONT MES DONNÉES ?
+---------------------
+  Mac     : ~/Library/Application Support/La Vigie des Risques/
+  Windows : %APPDATA%\La Vigie des Risques\
+  Fichier vigie-donnees.json + dossier « sauvegardes » (une copie par jour, 10 gardées).
+  Bulletins PDF : Documents/La Vigie des Risques/Bulletins
+  Réglages > Exporter la sauvegarde : fichier à importer dans la page Claude
+  ou sur un autre ordinateur.
+
+À SAVOIR
+--------
+  - Fonctionne hors ligne avec les dernières données ; Internet sert à les actualiser.
+  - Les estimations (indice feu, érosion, IA, pluie passée) sont marquées « Estimation ».
+  - L'application ne remplace pas les alertes officielles (FR-Alert, préfecture,
+    Vigicrues, Météo-France).
+  - Mises à jour : vérifiées au démarrage sur github.com/didail84/vigie-des-risques
+    (compatible Relais).

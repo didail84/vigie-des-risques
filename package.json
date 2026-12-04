@@ -1,0 +1,58 @@
+{
+  "name": "vigie-des-risques",
+  "productName": "La Vigie des Risques",
+  "version": "2.0.0",
+  "description": "Risques naturels : pluies, crues, érosion, feux de forêt, séismes et volcans — maison et chantiers",
+  "main": "main.js",
+  "author": "Didier Beltran",
+  "license": "MIT",
+  "homepage": "https://github.com/didail84/vigie-des-risques",
+  "repository": "github:didail84/vigie-des-risques",
+  "scripts": {
+    "start": "electron .",
+    "build:mac": "electron-builder --mac dir",
+    "build:win": "electron-builder --win dir --x64",
+    "build:linux": "electron-builder --linux dir"
+  },
+  "devDependencies": {
+    "electron": "37.10.3",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "fr.didail84.vigiedesrisques",
+    "productName": "La Vigie des Risques",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*",
+      "build/icone.png",
+      "!app/vendor/leaflet/*.map",
+      "!app/vendor/leaflet/*esm*",
+      "!app/vendor/leaflet/leaflet-src.js",
+      "build/tray.png",
+      "build/tray-alerte.png"
+    ],
+    "mac": {
+      "identity": null,
+      "category": "public.app-category.utilities",
+      "icon": "build/icone.png",
+      "target": "dir"
+    },
+    "win": {
+      "icon": "build/icone.png",
+      "target": "dir"
+    },
+    "linux": {
+      "icon": "build/icone.png",
+      "target": "dir",
+      "category": "Utility"
+    }
+  },
+  "dependencies": {
+    "nodemailer": "6.9.16"
+  }
+}

@@ -1,0 +1,31 @@
+# Construit l'application Mac et Windows à chaque nouvelle version (tag v*) et joint les fichiers à la release GitHub.
+name: Construction
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  construire:
+    strategy:
+      matrix:
+        include:
+          - os: macos-latest
+            cible: --mac zip --x64
+          - os: windows-latest
+            cible: --win zip --x64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx electron-builder ${{ matrix.cible }} --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: dist/*.zip

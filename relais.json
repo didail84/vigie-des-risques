@@ -1,0 +1,16 @@
+{
+  "id": "vigie-des-risques",
+  "nom": "La Vigie des Risques",
+  "version": "2.0.0",
+  "depot": "didail84/vigie-des-risques",
+  "type": "electron",
+  "installation": {
+    "mac": "Installer_Mac.command",
+    "windows": "Installer_Windows.bat"
+  },
+  "donnees": {
+    "mac": "~/Library/Application Support/La Vigie des Risques",
+    "windows": "%APPDATA%\\La Vigie des Risques"
+  },
+  "kit": "VigieDesRisques-installation.zip"
+}
