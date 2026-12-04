@@ -7,8 +7,23 @@ on:
 permissions:
   contents: write
 jobs:
+  banc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Banc d'essai du socle et des calculs (un seul cas faux bloque la version)
+        run: node tests/banc-socle.js && node tests/banc-calculs.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: controle-qualite
+          path: controle-*.json
   construire:
+    needs: banc
     strategy:
+      fail-fast: false
       matrix:
         include:
           - os: macos-latest

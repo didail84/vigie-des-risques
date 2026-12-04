@@ -3,10 +3,13 @@ const { app, BrowserWindow, ipcMain, dialog, shell, Menu, Tray, Notification, na
 const path = require('path');
 const fs = require('fs');
 const os = require('os');
+/* Banc d'essai (npm test) : données dans un dossier temporaire vide */
+const BANC = process.argv.includes('--banc-essai');
+if (BANC) app.setPath('userData', path.join(os.tmpdir(), 'vigie-des-risques-banc-' + process.pid));
 
 // Mac anciens (macOS 12 sur MacBook Pro 2011) : pas d'accélération graphique, évite l'écran blanc
 if (process.platform === 'darwin' && parseInt(os.release(), 10) <= 21) app.disableHardwareAcceleration();
-if (!app.requestSingleInstanceLock()) app.quit();
+if (!BANC && !app.requestSingleInstanceLock()) app.quit();
 
 const DOSSIER = () => app.getPath('userData');
 const FICHIER = () => path.join(DOSSIER(), 'vigie-donnees.json');
@@ -40,6 +43,7 @@ function creer() {
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: true, backgroundThrottling: false }
   });
   fen.on('close', e => { if (veilleFond && !quitter) { e.preventDefault(); fen.hide(); } });
+  if (BANC) require('./tests/demarrage.js')(fen, app);
   fen.loadFile(path.join(__dirname, 'app', 'index.html'));
   fen.webContents.setWindowOpenHandler(({ url }) => { if (/^https?:/.test(url)) shell.openExternal(url); return { action: 'deny' }; });
   fen.webContents.on('will-navigate', (e, url) => { if (!url.startsWith('file:')) { e.preventDefault(); shell.openExternal(url); } });
@@ -55,7 +59,11 @@ const menu = [
   { label: 'Affichage', submenu: [{ role: 'reload', label: 'Recharger' }, { role: 'zoomIn', label: 'Zoom +' }, { role: 'zoomOut', label: 'Zoom −' }, { role: 'resetZoom', label: 'Taille normale' }, { role: 'togglefullscreen', label: 'Plein écran' }, { role: 'toggleDevTools', label: 'Outils de développement' }] }
 ];
 
-app.whenReady().then(() => { if (process.platform === 'win32') app.setAppUserModelId('fr.didail84.vigiedesrisques'); Menu.setApplicationMenu(Menu.buildFromTemplate(menu)); creer(); creerTray(); });
+app.whenReady().then(() => {
+  if (process.platform === 'win32') app.setAppUserModelId('fr.didail84.vigiedesrisques');
+  require('./socle-main.js').installer({ app, ipcMain, shell, dialog, Notification, PKG: require('./package.json'), fenetre: () => fen });
+  Menu.setApplicationMenu(Menu.buildFromTemplate(menu)); creer(); if (!BANC) creerTray();
+});
 app.on('window-all-closed', () => { if (!veilleFond) app.quit(); });
 
 /* ---- réseau (sans restriction CORS) ---- */

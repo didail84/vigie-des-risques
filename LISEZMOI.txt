@@ -1,4 +1,4 @@
-LA VIGIE DES RISQUES — version 2.0.0
+LA VIGIE DES RISQUES — version 2.1.0
 Risques naturels pour la maison et les chantiers : pluies, crues, érosion,
 feux de forêt, séismes, volcans, argiles. Avec un mode enfants.
 

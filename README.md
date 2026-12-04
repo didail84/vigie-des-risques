@@ -4,6 +4,13 @@ Logiciel Mac / Windows (Electron) de surveillance des risques naturels pour la m
 fortes pluies et crues, érosion des terrains et des berges, feux de forêt, séismes, volcans,
 retrait-gonflement des argiles, submersion, avalanches. Interface en français, thème sombre, mode enfants.
 
+## Nouveautés 2.1
+
+- **Socle commun** des logiciels de Didier : bouton « ⚙ Sauvegardes et réglages » en bas (ou Ctrl+,) — sauvegardes automatiques dans `Documents/Didail/Sauvegardes` (une par jour, toutes les 30 min si modifié, avant chaque mise à jour) et restauration en un clic, 2ᵉ copie vers un NAS ou Drive, code de verrouillage, mode démo, journal des plantages.
+- **Base commune** : les chantiers de la Vigie apparaissent dans Roseau Gestion, PhotoMaster, Atelier Bois… ; Ctrl+K › « Surveiller les chantiers de la base commune » ajoute à la veille les chantiers localisés des autres logiciels.
+- **Ctrl+K** : recherche dans les lieux, les écrans et les commandes.
+- **Banc d'essai des calculs** (37 cas) : érosion USLE, indice feux, go / pas go, crues, séismes — lancé avant chaque fabrication.
+
 ## Nouveautés 2.0
 - Nouvelle interface : barre latérale par groupes, **Poste de veille** (indicateurs, tableau des lieux, panneau de détail, fil des alertes), barre d'état des sources, accent orange de la suite Chantier, nouvelle icône (la tour de veille).
 - **Veille de fond** : icône près de l'horloge, notifications système, heures silencieuses, lancement au démarrage.

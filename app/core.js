@@ -1,6 +1,6 @@
 // La Vigie des Risques — cœur : plateforme, données, services
 'use strict';
-const VERSION = '2.0.0';
+const VERSION = '2.1.0';
 const DEPOT = 'didail84/vigie-des-risques';
 const MODE = window.vigie ? 'app' : (window.VIGIE_CLAUDE ? 'claude' : 'web');
 
