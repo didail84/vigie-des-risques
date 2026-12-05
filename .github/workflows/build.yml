@@ -43,4 +43,6 @@ jobs:
       - uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
+          name: La Vigie des Risques ${{ github.ref_name }}
+          body_path: NOTES-VERSION.md
           files: dist/*.zip

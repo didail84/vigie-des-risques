@@ -1,7 +1,7 @@
 {
   "name": "vigie-des-risques",
   "productName": "La Vigie des Risques",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Risques naturels : pluies, crues, érosion, feux de forêt, séismes et volcans — maison et chantiers",
   "main": "main.js",
   "author": "Didier Beltran",

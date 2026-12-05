@@ -28,7 +28,7 @@
   }
 
   SC.init({
-    logiciel: 'La Vigie des Risques', version: (typeof VERSION !== 'undefined' ? VERSION : '2.1.0'), suite: 'chantier',
+    logiciel: 'La Vigie des Risques', version: (typeof VERSION !== 'undefined' ? VERSION : '2.2.0'), suite: 'chantier',
     cles: [CLE], depot: 'didail84/vigie-des-risques',
     recharger: function () {
       /* après une restauration : le miroir restauré redevient le fichier de données, puis on recharge */
@@ -104,4 +104,19 @@
   /* ---------- Aide ---------- */
   SC.aide.page({titre: 'Sauvegardes et restauration', texte: 'Bouton « ⚙ Sauvegardes et réglages » en bas (ou Ctrl+,) › Sauvegardes : une copie par jour, une toutes les 30 minutes si quelque chose a changé, une avant chaque mise à jour, dans Documents/Didail/Sauvegardes. La copie de secours quotidienne de la Vigie (menu Fichier › Dossier des données) continue aussi.'});
   SC.aide.page({titre: 'Surveiller les chantiers des autres logiciels', texte: 'Ctrl+K, puis « Surveiller les chantiers de la base commune » : chaque chantier localisé (avec GPS) dans Roseau Gestion, Atelier Bois ou PhotoMaster devient un lieu surveillé (pluie, crues, go / pas go). Les chantiers de la Vigie sont partagés automatiquement avec les autres logiciels.'});
+
+  /* ---------- Socle 3.0 : Le Carrefour — nouveautés, prochainement, liens avec les autres logiciels ---------- */
+  SC.conf.nouveautes = [{version: '2.2.0', date: '2026-12-05', lignes: [
+    {texte: 'Le Carrefour (Ctrl+Maj+K) : tous vos logiciels en tuiles, « Reprendre » là où vous en étiez, chercher dans tous les logiciels, santé de l’ensemble, copie de toutes les sauvegardes sur clé USB ou NAS.', aller: function () { window.Socle.carrefour.ouvrir(); }},
+    {texte: 'Réglages communs : thème, taille du texte, densité, langue, niveau d’affichage, clé de l’assistant IA, code de verrouillage, profils et en-tête société (PDF, devis) — changés une fois, appliqués dans tous les logiciels.', aller: function () { window.Socle.ui.reglages('communs'); }},
+    {texte: 'Fenêtre : Ctrl+Alt+← → ↑ ↓ rangent la fenêtre sur une moitié de l’écran (Ctrl+Alt+Entrée : grande), bords des panneaux à tirer à la souris, dispositions mémorisées, mode chantier à gros boutons (Ctrl+Alt+M).', aller: function () { window.Socle.fenetre.ouvrirDispositions(); }},
+    'Passer d’un logiciel à l’autre : Ctrl+Maj+1 à 9 pour vos favoris, « Côte à côte » pour en ouvrir un à droite de celui-ci, fiche chantier commune, presse-papiers chantier.',
+    'Niveau d’affichage des calculs : Simple (la réponse en clair), Détail ou Expert (Réglages communs › Affichage).',
+    {texte: 'Prochainement : votez pour les nouveautés qui vous serviraient et notez vos idées (Ctrl+K › « Mon idée »).', aller: function () { window.Socle.carrefour.ouvrirProchainement(); }}
+  ]}].concat(SC.conf.nouveautes || []);
+  SC.conf.prochainement = [
+    {id: "ifm", titre: "Indice forêt météo officiel (IFM)", texte: "Quand Météo-France le publie en données ouvertes."},
+    {id: "sms", titre: "Alertes par SMS", texte: "Pour l’équipe sur le chantier, sans ouvrir le logiciel."},
+    {id: "crues", titre: "Historique des crues par station", texte: "Les plus hautes eaux connues à côté de la hauteur du jour."}
+  ];
 })();

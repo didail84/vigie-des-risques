@@ -1,7 +1,7 @@
 {
   "id": "vigie-des-risques",
   "nom": "La Vigie des Risques",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "depot": "didail84/vigie-des-risques",
   "type": "electron",
   "installation": {
