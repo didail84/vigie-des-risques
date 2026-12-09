@@ -1,7 +1,7 @@
 {
   "name": "vigie-des-risques",
   "productName": "La Vigie des Risques",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "Risques naturels : pluies, crues, érosion, feux de forêt, séismes et volcans — maison et chantiers",
   "main": "main.js",
   "author": "Didier Beltran",
@@ -13,7 +13,12 @@
     "build:mac": "electron-builder --mac dir",
     "build:win": "electron-builder --win dir --x64",
     "build:linux": "electron-builder --linux dir",
-    "test": "node tests/banc-socle.js && node tests/banc-calculs.js && electron . --banc-essai --no-sandbox"
+    "test": "node tests/banc-socle.js && node tests/banc-calculs.js && electron . --banc-essai --no-sandbox",
+    "test:serie": "node tests/serie.js",
+    "test:complet": "node tests/serie.js --complet",
+    "test:commun": "node tests/serie-commune.js",
+    "test:securite": "node tests/securite.js",
+    "test:du-test": "node tests/test-du-test.js"
   },
   "devDependencies": {
     "electron": "37.10.3",
@@ -56,6 +61,6 @@
     }
   },
   "dependencies": {
-    "nodemailer": "6.9.16"
+    "nodemailer": "^10.6.5"
   }
 }

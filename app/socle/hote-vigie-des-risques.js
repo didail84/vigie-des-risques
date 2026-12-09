@@ -28,7 +28,7 @@
   }
 
   SC.init({
-    logiciel: 'La Vigie des Risques', version: (typeof VERSION !== 'undefined' ? VERSION : '2.2.0'), suite: 'chantier',
+    logiciel: 'La Vigie des Risques', version: (typeof VERSION !== 'undefined' ? VERSION : '2.2.1'), suite: 'chantier',
     cles: [CLE], depot: 'didail84/vigie-des-risques',
     recharger: function () {
       /* après une restauration : le miroir restauré redevient le fichier de données, puis on recharge */
@@ -106,7 +106,9 @@
   SC.aide.page({titre: 'Surveiller les chantiers des autres logiciels', texte: 'Ctrl+K, puis « Surveiller les chantiers de la base commune » : chaque chantier localisé (avec GPS) dans Roseau Gestion, Atelier Bois ou PhotoMaster devient un lieu surveillé (pluie, crues, go / pas go). Les chantiers de la Vigie sont partagés automatiquement avec les autres logiciels.'});
 
   /* ---------- Socle 3.0 : Le Carrefour — nouveautés, prochainement, liens avec les autres logiciels ---------- */
-  SC.conf.nouveautes = [{version: '2.2.0', date: '2026-12-05', lignes: [
+  SC.conf.nouveautes = [{version: '2.2.1', date: '2026-12-09', lignes: [
+    'Sécurité : module d’envoi des mails (nodemailer) mis à jour en version 10.6.5 — 22 failles connues de la version 6.9.16 corrigées.'
+  ]}, {version: '2.2.0', date: '2026-12-05', lignes: [
     {texte: 'Le Carrefour (Ctrl+Maj+K) : tous vos logiciels en tuiles, « Reprendre » là où vous en étiez, chercher dans tous les logiciels, santé de l’ensemble, copie de toutes les sauvegardes sur clé USB ou NAS.', aller: function () { window.Socle.carrefour.ouvrir(); }},
     {texte: 'Réglages communs : thème, taille du texte, densité, langue, niveau d’affichage, clé de l’assistant IA, code de verrouillage, profils et en-tête société (PDF, devis) — changés une fois, appliqués dans tous les logiciels.', aller: function () { window.Socle.ui.reglages('communs'); }},
     {texte: 'Fenêtre : Ctrl+Alt+← → ↑ ↓ rangent la fenêtre sur une moitié de l’écran (Ctrl+Alt+Entrée : grande), bords des panneaux à tirer à la souris, dispositions mémorisées, mode chantier à gros boutons (Ctrl+Alt+M).', aller: function () { window.Socle.fenetre.ouvrirDispositions(); }},

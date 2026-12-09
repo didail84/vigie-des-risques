@@ -24,6 +24,7 @@ Suite **Chantier** (accent orange de la version 2.0). Dépôt : `didail84/vigie-
 
 ## Historique
 
+- 2026-12-09 — **2.2.1** : série de tests commune (socle 3.1) ; Sécurité : module d’envoi des mails (nodemailer) mis à jour en version 10.6.5 — 22 failles connues de la version 6.9.16 corrigées
 - 2026-12-05 — **2.2.0** : socle 3.0.0 « Le Carrefour » (réglages communs, registre et lancement des logiciels, Ctrl+Maj+K, rangement de la fenêtre, panneaux redimensionnables, dispositions, mode chantier, presse-papiers chantier, envois entre logiciels, Quoi de neuf, Prochainement, Mon idée, astuces, santé).
 
 - 2026-12-04 : 2.1.0 — socle commun 2.0.1 et banc d'essai des calculs.

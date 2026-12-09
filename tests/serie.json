@@ -1,0 +1,15 @@
+{
+  "logiciel": "La Vigie des Risques",
+  "bancs": [
+    "node tests/banc-calculs.js"
+  ],
+  "mutation": {
+    "fichiers": [
+      "app/core.js"
+    ],
+    "commande": "node tests/banc-calculs.js",
+    "mutants": 30,
+    "seuil": 0.2,
+    "objectif": 0.7
+  }
+}
