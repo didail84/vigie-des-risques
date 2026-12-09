@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "electron": "37.10.3",
-    "electron-builder": "25.1.8"
+    "electron-builder": "26.18.0"
   },
   "build": {
     "appId": "fr.didail84.vigiedesrisques",
