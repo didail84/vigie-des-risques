@@ -51,4 +51,4 @@ npm start
 Géorisques (MTE / BRGM), Open-Meteo, Hub'Eau hydrométrie, Météo-France, CSEM-EMSC, USGS, Smithsonian GVP, IGN Géoplateforme.
 Ce logiciel ne remplace pas les alertes officielles.
 
-Licence MIT.
+© DIDIER BELTRAN — Toute reproduction et modification du logiciel est interdite. Tous droits réservés (voir LICENSE).

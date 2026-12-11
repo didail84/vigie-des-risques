@@ -5,7 +5,7 @@
   "description": "Risques naturels : pluies, crues, érosion, feux de forêt, séismes et volcans — maison et chantiers",
   "main": "main.js",
   "author": "Didier Beltran",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "homepage": "https://github.com/didail84/vigie-des-risques",
   "repository": "github:didail84/vigie-des-risques",
   "scripts": {

@@ -30,3 +30,6 @@ Suite **Chantier** (accent orange de la version 2.0). Dépôt : `didail84/vigie-
 - 2026-12-04 : 2.1.0 — socle commun 2.0.1 et banc d'essai des calculs.
 
 - 2026-12-04 : première mise en ligne du code sur GitHub.
+
+## Propriété (2026-12-11)
+- Mention « © DIDIER BELTRAN — Toute reproduction et modification du logiciel est interdite. » en bas de la fenêtre (barre d'état) et dans « À propos » — socle 3.2.0 pour les logiciels JavaScript, étiquette permanente de la barre d'état pour les logiciels Python. Licence : tous droits réservés (fichier `LICENSE`, `"license": "UNLICENSED"`), validé par Didier le 11/12/2026.

@@ -107,6 +107,7 @@
 
   /* ---------- Socle 3.0 : Le Carrefour — nouveautés, prochainement, liens avec les autres logiciels ---------- */
   SC.conf.nouveautes = [{version: '2.2.1', date: '2026-12-09', lignes: [
+    'Mention de propriété en bas de la fenêtre : © DIDIER BELTRAN — Toute reproduction et modification du logiciel est interdite.',
     'Sécurité : module d’envoi des mails (nodemailer) mis à jour en version 10.6.5 — 22 failles connues de la version 6.9.16 corrigées.'
   ]}, {version: '2.2.0', date: '2026-12-05', lignes: [
     {texte: 'Le Carrefour (Ctrl+Maj+K) : tous vos logiciels en tuiles, « Reprendre » là où vous en étiez, chercher dans tous les logiciels, santé de l’ensemble, copie de toutes les sauvegardes sur clé USB ou NAS.', aller: function () { window.Socle.carrefour.ouvrir(); }},

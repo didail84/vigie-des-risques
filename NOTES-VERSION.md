@@ -1,5 +1,8 @@
 ## La Vigie des Risques 2.2.1
 
+### Propriété
+- Mention en bas de la fenêtre et dans « À propos » : **© DIDIER BELTRAN — Toute reproduction et modification du logiciel est interdite.** Licence : tous droits réservés.
+
 ### Fiabilité — série de tests commune (09/12/2026)
 - Sécurité : module d’envoi des mails (nodemailer) mis à jour en version 10.6.5 — 22 failles connues de la version 6.9.16 corrigées.
 - Nouvelle série de tests commune à tous les logiciels (visite automatique, saisies pièges, sauvegardes, exports, hors ligne, grosse charge, sécurité, test du test), lancée sur Windows, Mac et Linux à chaque envoi.
